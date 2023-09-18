@@ -21,12 +21,6 @@ _start:
 
 .DELAY:                     // for loop delay
     mov r4, #0
-; .DELAYI:
-;     add r4, r4, #1
-;     cmp r4, #0xf00000       // control this value to change the delay
-;     bne .DELAYI
-;     bx  lr
-
 
 .GPFSEL4:
     .word	0x20200010
