@@ -1,0 +1,39 @@
+GP
+    SET for set GPIO to 1
+        GPSET0 for GPIO 0-31
+        GPSET1 for GPIO 32-53
+
+    CLR for set GPIO to 0
+        GPCLR0 for GPIO 0-31
+        GPCLR1 for GPIO 32-53
+
+    FSEL for set GPIO function
+        each GPFSELx register has 10 GPIO
+            GPFSEL0 for GPIO 0-9
+            GPFSEL3 for GPIO 30-39
+
+    RPI have 54 GPIO
+
+
+Instructions
+    ldr
+        Load to register
+    orr destination, op1, op2
+        OR register (pour garantir qu'un bit spécifique est mis à 1)
+    bic destination, op1, op2
+        AND NOT ( pour garantir qu'un bit spécifique est mis à 0)
+    str
+        Store from register
+    cmp
+        Compare
+    b
+        branchement to an address (like a goto)
+    bl
+        branchement to an address and save the return address (like a function call)
+        go back with bx lr
+
+
+autres
+    sp = stack pointer (pointer to the top of the stack)
+    # = instant value, not a pointer
+    0x = hexadecimal value
